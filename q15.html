@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Portfolio Website</title>
+    <link rel="stylesheet" href="q15.css">
+    
+    <style>
+        .banner {
+            background-color: #2c3e50;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+            text-transform: uppercase;
+        }
+        .project-card {
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            padding: 20px;
+            margin: 20px;
+            transition: transform 0.3s;
+        }
+        .project-card:hover {
+            transform: translateY(-10px);
+            background-color: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">VIT - Chennai</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="banner">
+        <h1>Welcome to My Portfolio</h1>
+        <p>Showcasing my journey in web development</p>
+    </header>
+
+    <section id="projects">
+        <div class="project-card">
+            <h3>Project One</h3>
+            <p>A simple marks report table using CSS.</p>
+        </div>
+        <div class="project-card">
+            <h3>Project Two</h3>
+            <p>A CSS Box Model demonstration page.</p>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 20px; background: #333333; color: #ffffff;">
+        <p>&copy; Siddharth Nair - 24BPS1143</p>
+    </footer>
+
+</body>
+</html>
